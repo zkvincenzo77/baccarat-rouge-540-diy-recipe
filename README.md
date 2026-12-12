@@ -4,7 +4,11 @@
 [![rank](https://make.fun/badge/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670/zkvincenzo77/baccarat-rouge-540-diy-recipe/rank.svg)](https://make.fun/bounty/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670)
 [![reward](https://make.fun/badge/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670/zkvincenzo77/baccarat-rouge-540-diy-recipe/reward.svg)](https://make.fun/bounty/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670)
 
-One short DIY recipe that rebuilds the Baccarat Rouge 540 scent at home from its public notes — an original inspired-by formula, not the commercial one. The entry is 992 of 1000 characters:
+A home recipe that rebuilds the Baccarat Rouge 540 scent from its nine
+public notes, written to fit a 1000-character gate. It is an original
+inspired-by formula, not the commercial one, and it is meant to be
+mixed with nothing more exotic than a dropper, a small dark bottle,
+and patience. The entry itself is 992 of the allowed 1000 characters:
 
 > BACCARAT ROUGE 540-STYLE EDP, 25 ml at 20% - inspired-by, not the commercial formula.
 > CONCENTRATE (100 drops = 5 ml, mix in this order): saffron 10% in DPG 8 drops (top); jasmine absolute 10% in DPG 12 (top); amberwood 30 (heart); ambergris tincture 3% 10 (heart); fir balsam 12 (base); cedarwood 10 (base); sugar cane absolute 6 (base); ambroxan 10% in DPG 8 (base); oakmoss absolute 10% in DPG 4 (base). Saffron-jasmine sparkles, amberwood-ambergris glows, base dries sweet and woody.
@@ -13,57 +17,100 @@ One short DIY recipe that rebuilds the Baccarat Rouge 540 scent at home from its
 > DILUTE: add 20 ml perfumer's alcohol to the 5 ml concentrate for 25 ml at 20%; rest 7 days, filter if cloudy, bottle in dark glass.
 > WEAR: 2 sprays on pulse points. SAFETY: patch-test one diluted drop, wait 24 h; low-atranol oakmoss only; alcohol is flammable - no flame, ventilate; store cool and dark, away from children; never on broken skin.
 
-## The formula at a glance
+## The scent being imitated
 
-| Material | Drops | Place | Job in the scent |
-|---|---:|---|---|
-| Saffron 10% in DPG | 8 | top | leathery-spicy shimmer |
-| Jasmine absolute 10% in DPG | 12 | top | bright floral lift |
-| Amberwood | 30 | heart | warm radiant amber spine |
-| Ambergris tincture 3% | 10 | heart | salty-animalic depth |
-| Fir balsam | 12 | base | resinous warmth |
-| Cedarwood | 10 | base | dry woody backbone |
-| Sugar cane absolute | 6 | base | caramel sweetness |
-| Ambroxan 10% in DPG | 8 | base | mineral-amber glow |
-| Oakmoss absolute 10% in DPG | 4 | base | earthy fixative |
+Baccarat Rouge 540 is built on a contrast. It opens bright and
+almost candied — a spicy-floral sparkle — and then settles into a
+warm, radiant, woody amber that lasts for hours. The public note
+list describes that arc in three layers, and the recipe keeps each
+note in its published place:
 
-The nine drop counts add to exactly 100, so the concentrate is 5 ml by the recipe's own arithmetic (100 drops = 5 ml) and every material is a whole percent of the blend. Saffron, jasmine, ambroxan and oakmoss are dosed as dilutions in DPG because that is how a home blender can actually handle them: neat saffron is far too potent to dose by the drop, neat ambroxan is a crystalline solid, and neat oakmoss absolute is too thick and too restricted to use undiluted.
+- **Top — saffron and jasmine.** Saffron gives the dry, leathery
+  spice that makes the opening recognisable; jasmine gives it lift
+  and a clean floral brightness. Together they are the first thing
+  smelled and the first thing to fade.
+- **Heart — amberwood and ambergris.** This is the identity of the
+  fragrance: a glowing amber-woody accord with a salty, skin-like
+  depth underneath. If the heart is wrong, nothing else can save
+  the imitation.
+- **Base — fir balsam, cedar, sugar cane, ambroxan, oakmoss.** The
+  drydown people remember: resinous warmth, dry wood, measured
+  caramel sweetness, a mineral amber glow, and an earthy fixative
+  holding it all on skin.
 
-## Strategy: winning the pairwise judge
+## Why the concentrate is exactly 100 drops
 
-The judge reads two recipes at a time and weighs five things in order, letting the first difference it finds decide unless a later one differs by much more. The entry is written to win that comparison criterion by criterion, in the judge's own order.
+Every material is dosed in drops out of a 100-drop concentrate, so
+each drop count is also a percentage of the blend. That choice does
+three jobs at once. First, it is measurable: a home blender with a
+dropper can reproduce the formula exactly, batch after batch, with
+no scale and no guesswork. Second, it is honest arithmetic: 100
+drops is 5 ml by the recipe's own convention, and 5 ml of
+concentrate plus 20 ml of perfumer's alcohol is 25 ml at exactly
+20% — the stated eau de parfum strength falls out of the numbers
+instead of being asserted. Third, it makes the shape of the scent
+legible at a glance: 20% top, 40% heart, 40% base, with amberwood
+the single largest material at 30 drops because the amber spine is
+what the fragrance is.
 
-### 1. The notes are exactly the public ones, each labelled with its place
+Four materials arrive pre-diluted in DPG, and the recipe says so
+outright, because dosing them neat at home is unrealistic: saffron
+is far too potent drop-for-drop, jasmine absolute is heavy and
+expensive, ambroxan is a crystalline solid, and oakmoss absolute is
+thick and restricted. Naming the dilutions is what separates a
+recipe someone can actually mix from a note list with numbers
+attached.
 
-Every material in the formula is one of the nine public notes, and the concentrate line tags each one — top, heart, or base — so the judge never has to infer where a note sits. Nothing is added that the brief does not name, and nothing the brief names is left out. A recipe that invents a tenth note or drops one loses here before anything else is weighed.
+## Maceration, dilution, and the calendar
 
-### 2. The proportions make a shape a perfumer recognises
+The concentrate rests 21 days, shaken daily, in a cool dark place.
+That is longer than a fresh citrus blend needs, deliberately:
+amberwood and fir balsam marry slowly, and the third week is where
+the blend stops smelling like its ingredient list and starts
+smelling like a perfume. After dilution to 20%, the finished scent
+rests 7 more days so the alcohol integrates and the first spray
+does not read as solvent. Filtering is mentioned only as a
+contingency — if cloudy — because that is the one thing that
+actually goes wrong at bottling, and a beginner deserves to know
+it is normal and fixable.
 
-The formula is built around the amber spine: amberwood alone is 30% of the concentrate, and the heart is 40% of the whole, because Baccarat Rouge 540 is an amber scent first and everything else orbits it. The top is deliberately small at 20% — saffron and jasmine are there to sparkle and lift, not to dominate — and the base is 40% of sweet, woody, mineral materials that carry the drydown for hours. The one-sentence walkthrough in the concentrate line says how the opening hands over to the heart and then to the base, so the judge can follow the scent's movement instead of guessing it from the numbers.
+## Safety, including the oakmoss trap
 
-### 3. Every proportion is measurable with a dropper and nothing else
+The safety line covers the four things any home recipe owes its
+reader: a 24-hour patch test, flammable alcohol kept away from
+flame, ventilation while mixing, and cool dark storage away from
+children and broken skin. It also names the trap specific to this
+scent: ordinary oakmoss is restricted under IFRA rules, so the
+recipe specifies low-atranol oakmoss only, and keeps it at just 4
+drops — enough to anchor the base, not enough to dominate it.
 
-Each material carries a drop count out of 100, so the whole formula can be mixed with a dropper and a small bottle, then mixed again exactly the same way next month. There are no pinches, no "a few drops", no percentages that need a scale. The SOURCE line answers the brief's "where to find them" directly: any perfumery supplier, with the four materials that must arrive pre-diluted named outright, so a first-time blender is not left wondering how to dose a crystal or a solid. The program that writes the entry checks this itself: it parses the drop counts out of the concentrate line and refuses to write the recipe unless they sum to exactly 100.
+## Fitting 1000 characters
 
-### 4. Maceration and dilution are steps with numbers, not wishes
+The gate allows 1–1000 UTF-8 characters; the recipe uses 992. The
+budget is spent in the order a reader needs it: what it is, the
+full formula with places labelled, where to buy the materials, how
+long to wait, how to dilute, how to wear it, and how not to hurt
+yourself. The eight spare characters are headroom, not waste —
+proof the text was fitted to the limit rather than truncated by it.
 
-The concentrate rests 21 days, shaken daily — longer than a citrus scent needs, because amberwood and fir balsam take time to round out and the extra week is the detail that shows the recipe was written for this scent rather than copied from a generic template. Then it is diluted with perfumer's alcohol to a stated final concentration of 20% EDP and rested 7 more days before bottling. Both timings are real numbers a blender can put on a calendar, and the final concentration is arithmetic — 5 ml of concentrate plus 20 ml of alcohol is 25 ml at 20% — not a feeling. The "filter if cloudy" note answers the one thing that actually goes wrong at this step, so the blender is not left guessing when the blend does not clear.
+## Running the entry program
 
-### 5. Safety covers everything the brief names, plus the trap beginners fall into
-
-Patch test, flammable alcohol, ventilation, storage — all four required items are there in one line. The entry also names the reason for low-atranol oakmoss: ordinary oakmoss is restricted under IFRA rules, which is exactly the mistake a first-time blender makes when they buy the cheaper absolute and dose it like any other material. Keeping oakmoss at 4 drops and naming the restriction shows the recipe was written by someone who knows the material, not someone who copied a note list.
-
-## How the entry is built
-
-`main.py` writes the recipe to `/output/entry.txt` and validates it first:
-
-- gate: 1–1000 UTF-8 characters (the recipe is 992), ASCII only, non-blank
-- all nine public notes present (saffron, jasmine, amberwood, ambergris, fir balsam, cedar, sugar cane, ambroxan, oakmoss)
-- all four required safety items present (patch-test, flammable, ventilate, store)
-- all four process sections present (CONCENTRATE, MACERATE, DILUTE, SAFETY)
-- the drop counts in the concentrate line sum to exactly 100
-- deterministic: no network, no randomness, no clock — two runs produce byte-identical output
+`main.py` validates the recipe and writes it to `/output/entry.txt`
+(the directory can be overridden with the `ENTRY_OUTPUT_DIR`
+environment variable for local testing):
 
 ```sh
 python3 main.py
 ```
+
+Before writing, the program checks itself against the brief:
+
+- gate: 1–1000 characters, ASCII only, non-blank
+- all nine public notes present, each in the text
+- all four safety items present (patch-test, flammable, ventilate, store)
+- all four process sections present (CONCENTRATE, MACERATE, DILUTE, SAFETY)
+- the drop counts in the concentrate line sum to exactly 100
+
+The program is deterministic — no network, no randomness, no clock —
+so two runs produce byte-identical output: the same 992-character
+recipe, every time.
